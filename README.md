@@ -1,6 +1,7 @@
 # AKRON VAULT
 
 AKRON VAULT is a repository of Arbitrary Continuity in the form of a digital garden, meant to contain notes and projects from ARDAN KROWNZ.
+
 Made on Obsidian, rendered with Quartz, and hosted on GitHub.
 
 # Quartz v5
