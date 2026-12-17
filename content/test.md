@@ -1,10 +1,9 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-17T13:16:15.804Z
-published: 2026-12-17T13:16:15.804Z
+modified: 2026-12-17T20:18:24.101Z
+published: 2026-12-17T20:18:24.101Z
 ---
-
 
 # TEST
 
@@ -14,8 +13,8 @@ published: 2026-12-17T13:16:15.804Z
 
 this is a test
 
-![[random_guy.png]]
+![[media/random_guy.png]]
 
-![[random_guy.png|100]]![[random_guy.png|100]]![[random_guy.png|100]]
+![[media/random_guy.png|100]]![[media/random_guy.png|100]]![[media/random_guy.png|100]]
 
 modif
