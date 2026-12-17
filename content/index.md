@@ -1,16 +1,18 @@
 ---
 publish: true
-title: AKRON VAULT (EN RE-RE-CONSTRUCTION)
+title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-17T13:27:38.337Z
+modified: 2026-12-17T13:51:09.052Z
 ---
 
 ## AKRON VAULT
+(EN RE-RE-CONSTRUCTION)
 
 ![[random_guy.png]]
 
 Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "Continuité Arbitraitre" à travers les méandres de la toile des hommes.
-La PURGE est toujours en marche, mais sous cette forme de partag, je me libère les mains de moultes copiers-collers à la con qui commencaient à me casser les couilles.
+
+La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient à me casser les couilles.
 
 ## PROJETS
 Projets à venir :
