@@ -2,7 +2,7 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-17T13:51:09.052Z
+modified: 2026-12-17T13:56:29.727Z
 ---
 
 ## AKRON VAULT
@@ -18,6 +18,7 @@ La PURGE est toujours en marche, mais sous cette forme, je me libère les mains 
 Projets à venir :
 - ACROSS
 - MEANDER
+- NOIR FANTASY
 - BACK FROM BLACK
 ___
 TEST
