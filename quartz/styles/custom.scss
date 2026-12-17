@@ -37,3 +37,21 @@
     padding: 0.5rem 0.75rem;
   }
 }
+
+/* Aligner le nom de la propriété et sa valeur sur la même ligne */
+.note-properties .property-row,
+.quartz-properties .property-row,
+.properties-table tr {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.note-properties .property-key,
+.quartz-properties .property-key,
+.properties-table th,
+.properties-table td:first-child {
+  flex-shrink: 0;
+  min-width: 120px; /* Ajustez selon la longueur de vos noms de propriétés */
+}
