@@ -2,14 +2,14 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-17T13:56:52.085Z
-published: 2026-12-17T13:56:52.085Z
+modified: 2026-12-17T17:09:54.489Z
+published: 2026-12-17T17:09:54.489Z
 ---
 
 # AKRON VAULT
 (EN RE-RE-CONSTRUCTION)
 
-![[random_guy.png]]
+![[media/random_guy.png]]
 
 Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "Continuité Arbitraitre" à travers les méandres de la toile des hommes.
 
@@ -30,3 +30,9 @@ this is a link : [[test_4]]
 ___
 This is a blank Quartz installation.
 See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+
+
+| BASE           | CANVAS             |
+| -------------- | ------------------ |
+| ![[base.base]] | ![[canvas.canvas]] |
+
