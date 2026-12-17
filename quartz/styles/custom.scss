@@ -1,39 +1,3 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
-
-/* Outlined table look for the Quartz Properties panel */
-.note-properties {
-  border: 1px solid var(--lightgray);
-  border-radius: 6px;
-  overflow: hidden;
-  margin-bottom: 1.5rem;
-  background-color: var(--light);
-
-  /* Individual property rows */
-  .property-row,
-  tr {
-    display: grid;
-    grid-template-columns: 140px 1fr;
-    border-bottom: 1px solid var(--lightgray);
-
-    &:last-child {
-      border-bottom: none;
-    }
-  }
-
-  /* Key (left column) & Value (right column) cells */
-  .property-key,
-  th {
-    padding: 0.5rem 0.75rem;
-    font-weight: 600;
-    background-color: var(--highlight);
-    border-right: 1px solid var(--lightgray);
-    text-align: left;
-  }
-
-  .property-value,
-  td {
-    padding: 0.5rem 0.75rem;
-  }
-}
