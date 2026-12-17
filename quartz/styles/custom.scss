@@ -1,3 +1,40 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+@use "./base.scss";
+
+/* Replace .note-properties with the outer selector shown in DevTools if different */
+.note-properties {
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 1rem 0 1.5rem;
+  background: var(--light);
+
+  /* If rendered as a <table> */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+  }
+
+  tr + tr {
+    border-top: 1px solid var(--lightgray);
+  }
+
+  th,
+  td {
+    padding: 0.45rem 0.75rem;
+    vertical-align: top;
+    text-align: left;
+  }
+
+  th,
+  td:first-child {
+    width: 28%;
+    font-weight: 600;
+    color: var(--darkgray);
+    background: var(--highlight);
+    border-right: 1px solid var(--lightgray);
+  }
+}
