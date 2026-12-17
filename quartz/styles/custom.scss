@@ -1,6 +1,11 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+.metadata-container {
+    margin-bottom: 0px;
+}
+
 @use "./base.scss";
 
 /* Replace .note-properties with the outer selector shown in DevTools if different */
