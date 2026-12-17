@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: └
+  baseUrl: ardankrownz.github.io/akronvault
   ignorePatterns:
     - private
     - templates
