@@ -253,6 +253,8 @@ plugins:
         - description
         - tags
         - aliases
+        - orig
+        - last
       excludedProperties: []
       hidePropertiesView: false
     order: 5
