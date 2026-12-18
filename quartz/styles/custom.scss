@@ -1,3 +1,54 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// EXPLORER
+.explorer-ul {
+  // Highlight the folder row when its link has the .active class
+  .folder-container:has(> div > a.active),
+  .folder-container:has(> a.active),
+  .folder-container.active {
+    background-color: var(--highlight);
+    border-radius: 5px;
+    padding: 0.15rem 0.4rem;
+    margin-left: -0.4rem;
+
+    .folder-title {
+      color: var(--secondary);
+      font-weight: 600;
+    }
+  }
+}
+
+// TOC HIGHLIGHT ON HOVER
+.toc a {
+  color: var(--secondary);
+  display: block;
+  border-radius: 10px;
+}
+.toc a:hover {
+  color: var(--tertiary);
+  background-color: var(--highlight);
+  border-radius: 10px;
+}
+// TOC UNDERLINE ON FOCUS
+.toc a:focus {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.toc-content li:has(> a.in-view):not(:has(~ li a.in-view)) > a.in-view,
+.toc-content li:has(a.in-view):not(li:has(a.in-view) ~ li:has(a.in-view)) a.in-view {
+  background-color: var(--highlight);
+}
+
+// FRONTMATTER
+.metadata-container {
+    margin-bottom: 0px;
+	padding-bottom: 0px;
+}
+// FRONTMATTER TAGS COLOR : quartz change tags color in frontmatter properties
+[class*="properties"] {
+  a[href*="/tags/"],
+  .tag { color: var(--secondary); }
+}

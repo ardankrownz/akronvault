@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: sv-SE 
   baseUrl: ardankrownz.github.io/akronvault
   ignorePatterns:
     - private
@@ -49,7 +49,7 @@ plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
     options:
-      defaultDateType: modified
+      defaultDateType: published
       priority:
         - frontmatter
         - git
@@ -265,13 +265,13 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source: "@quartz-community/obsidian-plugin-excalidraw"
+  - source: github:eclecticpassions/quartz-metadata-row
     enabled: true
-    options:
-      enableInteraction: true
-      darkMode: auto
-      exportPadding: 20
+    options: {}
     order: 50
+    layout:
+      position: beforeBody
+      priority: 15
 layout:
   groups:
     toolbar:

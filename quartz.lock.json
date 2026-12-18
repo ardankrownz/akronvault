@@ -1,4 +1,11 @@
 {
   "version": "1.0.0",
-  "plugins": {}
+  "plugins": {
+    "quartz-metadata-row": {
+      "source": "github:eclecticpassions/quartz-metadata-row",
+      "resolved": "https://github.com/eclecticpassions/quartz-metadata-row.git",
+      "commit": "155721d3d3047154a1ca6be65eb1ec5a107a966c",
+      "installedAt": "2026-12-18T01:01:35.307Z"
+    }
+  }
 }
