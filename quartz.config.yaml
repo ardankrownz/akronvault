@@ -89,6 +89,8 @@ plugins:
     layout:
       position: left
       priority: 60
+    options:
+      maxDepth: 4
   - source: "@quartz-community/description"
     enabled: true
     order: 70
