@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-17T20:18:24.101Z
-published: 2026-12-17T20:18:24.101Z
+modified: 2026-12-19T16:42:35.941Z
+published: 2026-12-19T16:42:35.941Z
 ---
 
 # TEST
@@ -18,3 +18,5 @@ this is a test
 ![[media/random_guy.png|100]]![[media/random_guy.png|100]]![[media/random_guy.png|100]]
 
 modif
+
+external link [[obsidian]]
