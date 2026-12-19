@@ -37,18 +37,97 @@
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
-.toc-content li:has(> a.in-view):not(:has(~ li a.in-view)) > a.in-view,
-.toc-content li:has(a.in-view):not(li:has(a.in-view) ~ li:has(a.in-view)) a.in-view {
+// TOC HIGHLIGHT IN VIEW
+.toc-content li:has(> a.in-view):not(:has(~ li a.in-view)) > a {
   background-color: var(--highlight);
 }
 
 // FRONTMATTER
+.note-properties {
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  
+   //.note-properties-header {
+    //border-bottom: 1px solid var(--lightgray);
+    //}
+}
+.note-properties-header {
+  margin: 0 0 0 0;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  // Push the last child (the property count) to the far right
+  // while keeping the chevron icon and "Properties" label grouped on the left
+  > :last-child {
+    margin-left: auto;
+  }
+}
+.note-properties-row {
+	border-top: 1px solid var(--lightgray);
+}
+
+// METADATA GRAY
 .metadata-container {
     margin-bottom: 0px;
-	padding-bottom: 0px;
+	text-color: (--lightgray);
 }
+
 // FRONTMATTER TAGS COLOR : quartz change tags color in frontmatter properties
 [class*="properties"] {
   a[href*="/tags/"],
   .tag { color: var(--secondary); }
 }
+[class*="content-meta"] {
+ color: var(--gray);
+}
+
+// SEACH BOXES SWITCH
+.search-space .search-prompt {
+  order: 1;
+  height: 70vh; // Pick any fixed height (e.g. 520px, 65vh, 70dvh)
+}
+.search-space .search-preview {
+  order: 2;
+  height: 70vh; // Pick any fixed height (e.g. 520px, 65vh, 70dvh)
+}
+
+.search-space {
+  .preview-container {
+    flex: 1;
+    > * { width: 100%; }
+  }
+}
+
+// SIDEBARS
+.left {
+	padding: 2rem 2rem 2rem;
+}
+.right {
+	padding: 2rem 2rem 2rem;
+}
+
+// PAGE CHANGE WIDTH
+.page {
+  width: 100%;
+  max-width: none; // 1800px ou 90vw pour une largeur fluide
+}
+.page-header {
+ margin-top: 2rem;
+}
+.allow-fold-headings {
+  width: 100%;
+  max-width: none; // 800px or `none` to fill its parent container
+  margin-inline: auto; // keeps the wider block centered
+}
+ .article-title {
+    margin: 1rem 0 0.5rem;
+}
+
+// TEXT
+h2 { border-bottom: 8px solid var(--lightgray); 
+ margin: 2rem 0 1rem;
+}
+h3 {border-bottom: 2px solid var(--lightgray);
+ 
+}
+h4 {border-bottom: 2px dotted var(--lightgray); }

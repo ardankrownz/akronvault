@@ -6,7 +6,7 @@ configuration:
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: sv-SE 
+  locale: en-US
   baseUrl: ardankrownz.github.io/akronvault
   ignorePatterns:
     - private
@@ -87,8 +87,8 @@ plugins:
     enabled: true
     order: 50
     layout:
-      position: right
-      priority: 30
+      position: left
+      priority: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -173,6 +173,12 @@ plugins:
       group: toolbar
       groupOptions:
         grow: true
+      options:
+    enablePreview: true
+    fieldPriority:
+      - title
+      - content
+      - tags
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
@@ -265,13 +271,6 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source: github:eclecticpassions/quartz-metadata-row
-    enabled: true
-    options: {}
-    order: 50
-    layout:
-      position: beforeBody
-      priority: 15
 layout:
   groups:
     toolbar:
