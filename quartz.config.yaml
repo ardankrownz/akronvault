@@ -275,7 +275,7 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source: ./custom-plugins/image-zoom
+  - source: github:mgxhkefate/image-zoom
     enabled: true
     options: {}
     order: 50

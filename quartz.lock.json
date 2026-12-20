@@ -2,10 +2,10 @@
   "version": "1.0.0",
   "plugins": {
     "image-zoom": {
-      "source": "./custom-plugins/image-zoom",
-      "resolved": "C:\\Users\\armag\\akronvault\\custom-plugins\\image-zoom",
-      "commit": "local",
-      "installedAt": "2026-12-20T14:31:23.231Z"
+      "source": "github:mgxhkefate/image-zoom",
+      "resolved": "https://github.com/mgxhkefate/image-zoom.git",
+      "commit": "b20d303076c714ef0944e28adeec3e56b491000b",
+      "installedAt": "2026-12-20T23:11:44.365Z"
     }
   }
 }
