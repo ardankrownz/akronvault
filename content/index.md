@@ -2,12 +2,12 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-20T02:05:52.969Z
-published: 2026-12-20T02:05:52.969Z
+modified: 2026-12-20T04:44:37.502Z
+published: 2026-12-20T04:44:37.502Z
 ---
 
 # AKRON VAULT
-(EN RE-RE-CONSTRUCTION)
+(EN RE-RE-CONSTRUCTION  // IN RE-RE-WORK) >> ENGLISH : [[index_en]]
 
 ![[media/random_guy.png]]
 
