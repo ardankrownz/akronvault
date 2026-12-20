@@ -162,6 +162,7 @@ plugins:
       priority: 50
     options:
       folderDefaultState: open
+      useSavedState: true
   - source: "@quartz-community/graph"
     enabled: true
     layout:
@@ -264,6 +265,7 @@ plugins:
         - description
         - tags
         - aliases
+        - author
         - orig
         - last
       excludedProperties: []
@@ -273,6 +275,10 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  - source: ./custom-plugins/image-zoom
+    enabled: true
+    options: {}
+    order: 50
 layout:
   groups:
     toolbar:
