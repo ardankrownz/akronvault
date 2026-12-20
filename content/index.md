@@ -2,35 +2,40 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-18T17:17:20.359Z
-published: 2026-12-18T17:17:20.359Z
+modified: 2026-12-20T04:44:37.502Z
+published: 2026-12-20T04:44:37.502Z
 ---
 
 # AKRON VAULT
-(EN RE-RE-CONSTRUCTION)
+(EN RE-RE-CONSTRUCTION  // IN RE-RE-WORK) >> ENGLISH : [[index_en]]
 
 ![[media/random_guy.png]]
 
-Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "Continuité Arbitraitre" à travers les méandres de la toile des hommes.
+Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "**Continuité Arbitraitre**" à travers les méandres de la toile des hommes.
 
 La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient à me casser les couilles.
 
+> [!warning] MAIS PRENEZ GARDE
+> Cet endroit n'est pas tout le monde. Attendez vous à :
+> - de la fiction qui part dans tous les sens
+> - des notes en vrac TRES expérimentales
+> - de la violence et des scénarios parfois suggestifs
+> - de l'humour noir parfois TRES douteux
+
 ## PROJETS
-Projets à venir :
-- ACROSS
-- MEANDER
-- NOIR FANTASY
-- BACK FROM BLACK
-___
-TEST
 
-this is a link : [[test]]
-this is a link : [[test_4]]
+> [!todo] PROJETS EN COURS
+> - **ACROSS** : à migrer, purger, publier 🟥⬛⬛⬛⬛
+> - **MEANDER** : à rassembler, republier, retraduire 🟧🟧🟧⬛⬛
+> - **NOIR FANTASY** : à migrer, purger, publier 🟧🟧⬛⬛⬛
+> - **BACK FROM BLACK** : à migrer, transcrire, purger, publier 🟧🟧🟧⬛⬛
 
 ___
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+## TEST
 
+this is a test link : [[test]]
+
+## INDEX
 
 | BASE           | CANVAS             |
 | -------------- | ------------------ |

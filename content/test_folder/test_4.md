@@ -2,20 +2,14 @@
 publish: true
 title: TEST 44
 created: 2026-12-17T13:10:56.371Z
-modified: 2026-12-18T17:12:27.133Z
-published: 2026-12-18T17:12:27.133Z
+modified: 2026-12-20T02:01:52.215Z
+published: 2026-12-20T02:01:52.215Z
 tags:
   - "#a"
 Author: MOI
 ---
 
 this is test 4
-
-\~={red}COLOR TEST=\~
-🟥 <font color="red">RED</font>
-
-==🟠ORANGE==
-
 
 ![[media/random_guy.png]]
 

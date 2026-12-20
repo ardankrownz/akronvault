@@ -1,14 +1,13 @@
 ---
 publish: true
 created: 2026-12-16T18:11:19.614Z
-modified: 2026-12-19T21:16:56.616Z
-published: 2026-12-19T21:16:56.616Z
+modified: 2026-12-20T02:01:27.989Z
+published: 2026-12-20T02:01:27.989Z
 ---
 
 [[test]]
 
 modif
-
 
 # PARA 1
 
