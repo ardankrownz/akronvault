@@ -275,10 +275,6 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source: ./custom-plugins/image-zoom
-    enabled: true
-    options: {}
-    order: 50
 layout:
   groups:
     toolbar:

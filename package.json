@@ -140,7 +140,7 @@
     "typescript": "^7.0.2"
   },
   "allowScripts": {
-    "@parcel/watcher@2.6.0": true,
-    "esbuild@0.28.2": true
+    "@parcel/watcher": false,
+    "esbuild": false
   }
 }
