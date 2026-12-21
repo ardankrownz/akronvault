@@ -2,8 +2,8 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-20T04:41:09.118Z
-modified: 2026-12-20T04:50:32.790Z
-published: 2026-12-20T04:50:32.790Z
+modified: 2026-12-21T22:18:12.807Z
+published: 2026-12-21T22:18:12.807Z
 ---
 
 # AKRON VAULT
@@ -24,8 +24,10 @@ The PURGE is still going, but in this form, im free from tedious and shitty copy
 
 ## PROJECTS
 
-> [!todo] PROJECTS IN WORK
-> - **ACROSS** : to migrate, purge, publish 🟥⬛⬛⬛⬛
-> - **MEANDER** : to gather, republish, retranslate 🟧🟧🟧⬛⬛
-> - **NOIR FANTASY** : to migrate, purge, publish 🟧🟧⬛⬛⬛
-> - **BACK FROM BLACK** : to migrate, transcript, purge, publish 🟧🟧🟧⬛⬛
+> [!todo]+ PROJECTS IN WORK
+> |PROJET|TODO|WIP|
+> | --- | --- | --- |
+> |- **ACROSS**|to migrate, purge, publish|🟥⬛⬛⬛⬛|
+> |- **MEANDER**|to gather, republish, retranslate|🟧🟧🟧⬛⬛|
+> |- **NOIR FANTASY**|to migrate, purge, publish|🟧🟧⬛⬛⬛|
+> |- **BACK FROM BLACK**|to migrate, transcript, purge, publish|🟧🟧🟧⬛⬛|
