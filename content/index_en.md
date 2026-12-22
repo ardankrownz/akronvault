@@ -9,7 +9,7 @@ published: 2026-12-21T22:18:12.807Z
 # AKRON VAULT
 (IN RE-RE-WORK // EN RE-RE-CONSTRUCTION) >> FRANCAIS : [[index]]
 
-![[media/random_guy.png]]
+![[AKRONVAULT/media/random_guy.png]]
 
 Welcome brothers. This is another attempt to deploy the "**Arbitrary Continuity**" through the meanderours net craft of man.
 
