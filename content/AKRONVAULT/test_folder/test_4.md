@@ -11,7 +11,7 @@ Author: MOI
 
 this is test 4
 
-![[media/random_guy.png]]
+![[AKRONVAULT/media/random_guy.png]]
 
 ## PARA 1
 

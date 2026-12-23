@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-20T04:41:17.157Z
-published: 2026-12-20T04:41:17.157Z
+modified: 2026-12-22T11:05:27.225Z
+published: 2026-12-22T11:05:27.225Z
 ---
 
 # TEST
@@ -22,9 +22,20 @@ external link [[obsidian]]
 
 ### TEST 3 - [[test3]]
 
-![[media/random_guy.png]]
+![[AKRONVAULT/media/random_guy.png]]
 
-![[media/random_guy.png|100]]![[media/random_guy.png|100]]![[media/random_guy.png|100]]
+![[AKRONVAULT/media/random_guy.png|100]]![[AKRONVAULT/media/random_guy.png|100]]![[AKRONVAULT/media/random_guy.png|100]]
+
+## INDEX
+
+| BASE           | CANVAS                  |
+| -------------- | ----------------------- |
+| ![[base.base]] | ![[canvas_test.canvas]] |
+
+[[base.base]] [[canvas_test.canvas]]
+
+![[base.base]]
+![[canvas_test.canvas]]
 
 # TEMPLATE
 
