@@ -177,11 +177,11 @@ plugins:
       groupOptions:
         grow: true
       options:
-    enablePreview: true
-    fieldPriority:
-      - title
-      - content
-      - tags
+        enablePreview: true
+        fieldPriority:
+          - title
+          - content
+          - tags
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:

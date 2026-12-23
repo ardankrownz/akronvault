@@ -22,7 +22,7 @@
 // SIDEBARS
 .left {
  padding: 2rem 2rem 2rem;
- resize: horizontal; // LEFT RESIZE
+ resize: both; // LEFT RESIZE horizontal
  overflow: scroll;
  max-width: fill-available;
 }
@@ -54,34 +54,52 @@
 // ____________________________________________________________
 // EXPLORER
 .explorer {
-	h2 {	border-bottom: 2px solid var(--lightgray) ; margin: 0 0 0; }	
-	.title-button > svg:nth-child(2) { margin-bottom: 0; }
-	.explorer-ul { padding-left: 0 ; }
-	li.tree-item:nth-child(1) { padding-bottom: 0 ; }
+  margin-top: 0; margin-bottom: 0;
+  h2 { border-bottom: 2px solid var(--lightgray) ; margin: 0 0 0; }	
+  .title-button > svg:nth-child(2) { margin-bottom: 0; }
+  .explorer-ul {
+    padding-left: 0 ; padding-bottom: 0 ;
+  }
+  li.tree-item:nth-child(1) { padding-bottom: 0 ; }
 }
 .explorer-content {
+ font-weight: bold;
  margin: 0 0 0 ;
-}
-.folder-container { margin-bottom: 0; padding-bottom: 0;}
-.folder-button { margin-bottom: 0; }
-.folder-title a:hover { text-decoration: underline;}
-
-.explorer-ul {
-  // Highlight the folder row when its link has the .active class
-  .folder-container:has(> div > a.active),
-  .folder-container:has(> a.active),
-  .folder-container.active {
-    background-color: var(--highlight);
-    border-radius: 5px;
-    padding: 0.15rem 0.4rem;
-    margin-left: -0.4rem;
-
-    .folder-title {
-      color: var(--secondary);
-      font-weight: 600;
-    }
+ .folder-container { // FOLDER
+	 margin-bottom: 0; padding-bottom: 0;
+  .folder-title, a.folder-title, button.folder-title { // FOLDER TITLE COLOR
+    //color: var(--secondary); // Or any hex/RGB value like #284b63
+    //&:hover {color: var(--tertiary); }
   }
 }
+.folder-button { margin-bottom: 0; }
+.folder-title a:hover { text-decoration: underline;}
+}
+.nav-file-title {
+	color: var(--secondary);
+}
+
+.explorer-content ul li > a.active { // FILE
+ color: var(--tertiary)
+}
+
+// .explorer-ul { // HIGHLIGHT FOLDER ROW DOESNT WORK
+  // // Highlight the folder row when its link has the .active class
+  // .folder-container:has(> div > a.active),
+  // .folder-container:has(> a.active),
+  // .folder-container.active {
+    // background-color: var(--highlight);
+    // border-radius: 5px;
+    // padding: 0.15rem 0.4rem;
+    // margin-left: -0.4rem;
+
+    // .folder-title {
+      // color: var(--secondary);
+      // font-weight: 600;
+    // }
+  // }
+// }
+
 // ____________________________________________________________
 // TOC HIGHLIGHT ON HOVER
 .toc a {
