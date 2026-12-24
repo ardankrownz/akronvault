@@ -165,6 +165,7 @@ plugins:
       position: left
       priority: 40
     options:
+      folderClickBehavior: link # Clicking the folder name navigates to its page; clicking the arrow toggles collapse
       folderDefaultState: collapsed
       useSavedState: true
   - source: "@quartz-community/graph"

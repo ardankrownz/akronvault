@@ -63,10 +63,14 @@
   li.tree-item:nth-child(1) { padding-bottom: 0 ; }
 }
 .explorer-content {
- font-weight: bold;
- margin: 0 0 0 ;
- .folder-container { // FOLDER
-	 margin-bottom: 0; padding-bottom: 0;
+  font-weight: bold;
+  margin: 0 0 0 ;
+  .folder-container { // FOLDER
+    margin-bottom: 0; padding-bottom: 0;
+    .folder-container > div > a.active,
+    .folder-container > div > button.active {
+      color: var(--tertiary);
+	}
   .folder-title, a.folder-title, button.folder-title { // FOLDER TITLE COLOR
     //color: var(--secondary); // Or any hex/RGB value like #284b63
     //&:hover {color: var(--tertiary); }
