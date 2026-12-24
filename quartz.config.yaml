@@ -149,6 +149,10 @@ plugins:
     enabled: true
   - source: "@quartz-community/canvas-page"
     enabled: true
+    options:
+      enableInteraction: true
+      initialZoom: 1
+    order: 45
   - source: "@quartz-community/content-page"
     enabled: true
   - source: "@quartz-community/folder-page"
@@ -176,12 +180,12 @@ plugins:
       group: toolbar
       groupOptions:
         grow: true
-      options:
-        enablePreview: true
-        fieldPriority:
-          - title
-          - content
-          - tags
+    options:
+      enablePreview: true
+      fieldPriority:
+        - title
+        - content
+        - tags
   - source: "@quartz-community/backlinks"
     enabled: true
     layout:
@@ -254,7 +258,9 @@ plugins:
       display: mobile-only
   - source: "@quartz-community/bases-page"
     enabled: true
-    options: {}
+    options:
+      linkResolution: shortest
+      propertyLabels: name
     order: 50
   - source: "@quartz-community/note-properties"
     enabled: true
