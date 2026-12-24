@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Les Contes des Méandres
 created: 2026-04-06T13:56:51.006Z
-modified: 2026-12-22T11:09:06.389Z
-published: 2026-12-22T11:09:06.389Z
+modified: 2026-12-24T12:23:41.412Z
+published: 2026-12-24T12:23:41.412Z
 ---
 
 
@@ -45,7 +45,7 @@ Dev : 2005-2010, 2015-2020
 [[meander_link]]
 
 ## MEANDERS
-[[meander.base]]
+[[meander_index.base]]
 
 ### MEANDER CORE
 [[meander_core]] - 

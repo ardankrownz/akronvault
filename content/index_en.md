@@ -2,14 +2,14 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-20T04:41:09.118Z
-modified: 2026-12-21T22:18:12.807Z
-published: 2026-12-21T22:18:12.807Z
+modified: 2026-12-24T12:18:34.446Z
+published: 2026-12-24T12:18:34.446Z
 ---
 
 # AKRON VAULT
 (IN RE-RE-WORK // EN RE-RE-CONSTRUCTION) >> FRANCAIS : [[index]]
 
-![[AKRONVAULT/media/random_guy.png]]
+![[quartz/media/random_guy.png]]
 
 Welcome brothers. This is another attempt to deploy the "**Arbitrary Continuity**" through the meanderours net craft of man.
 
