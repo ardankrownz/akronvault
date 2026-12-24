@@ -1,0 +1,11 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.ext != "ini"
+    order:
+      - file.folder
+      - file.name
+    columnSize:
+      file.folder: 236
