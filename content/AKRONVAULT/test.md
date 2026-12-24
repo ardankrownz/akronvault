@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-24T00:37:37.587Z
-published: 2026-12-24T00:37:37.587Z
+modified: 2026-12-24T10:25:47.795Z
+published: 2026-12-24T10:25:47.795Z
 ---
 
 # TEST
@@ -19,6 +19,8 @@ this is a test
 
 external link [[obsidian]]
 [[index_en]]
+
+[[testx.md]]
 
 ### TEST 3 - [[test3]]
 
