@@ -1,0 +1,20 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("A_X/Meander")
+        - file.ext != "ini"
+    order:
+      - file.folder
+      - file.name
+      - name
+      - x
+      - apro
+      - orig
+      - edit
+      - last
+      - file.mtime
+    sort:
+      - property: file.folder
+        direction: ASC
