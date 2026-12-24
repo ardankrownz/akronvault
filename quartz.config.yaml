@@ -270,11 +270,12 @@ plugins:
       includeAll: false
       includedProperties:
         - description
-        - tags
         - aliases
         - author
+        - time
         - orig
         - last
+        - tags
       excludedProperties: []
       hidePropertiesView: false
     order: 5
