@@ -2,8 +2,8 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-22T11:01:25.100Z
-published: 2026-12-22T11:01:25.100Z
+modified: 2026-12-24T00:37:37.620Z
+published: 2026-12-24T00:37:37.620Z
 ---
 
 # AKRON VAULT
@@ -32,15 +32,19 @@ La PURGE est toujours en marche, mais sous cette forme, je me libère les mains 
 > |- **NOIR FANTASY**|à migrer, purger, publier|🟧🟧⬛⬛⬛|
 > |- **BACK FROM BLACK**|à migrer, transcrire, purger, publier|🟧🟧🟧⬛⬛|
 
-
-## INDEX
-
-| BASE           | CANVAS                  |
-| -------------- | ----------------------- |
-| ![[base.base]] | ![[canvas_test.canvas]] |
-
-___
-
 ## TEST
 
 this is a test link : [[test]]
+
+## INDEX
+
+### CANVAS
+
+![[canvas.canvas]]
+
+### BASE
+
+![[base.base]]
+
+___
+

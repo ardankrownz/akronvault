@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-22T11:05:27.225Z
-published: 2026-12-22T11:05:27.225Z
+modified: 2026-12-24T00:37:37.587Z
+published: 2026-12-24T00:37:37.587Z
 ---
 
 # TEST
@@ -30,12 +30,12 @@ external link [[obsidian]]
 
 | BASE           | CANVAS                  |
 | -------------- | ----------------------- |
-| ![[base.base]] | ![[canvas_test.canvas]] |
+| ![[base.base]] | ![[canvas.canvas]] |
 
-[[base.base]] [[canvas_test.canvas]]
+[[base.base]] [[canvas.canvas]]
 
 ![[base.base]]
-![[canvas_test.canvas]]
+![[canvas.canvas]]
 
 # TEMPLATE
 
