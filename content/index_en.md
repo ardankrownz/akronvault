@@ -2,8 +2,8 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-20T04:41:09.118Z
-modified: 2026-12-24T12:18:34.446Z
-published: 2026-12-24T12:18:34.446Z
+modified: 2026-12-24T14:05:47.835Z
+published: 2026-12-24T14:05:47.835Z
 ---
 
 # AKRON VAULT
@@ -25,9 +25,13 @@ The PURGE is still going, but in this form, im free from tedious and shitty copy
 ## PROJECTS
 
 > [!todo]+ PROJECTS IN WORK
-> |PROJET|TODO|WIP|
-> | --- | --- | --- |
 > |- **ACROSS**|to migrate, purge, publish|🟥⬛⬛⬛⬛|
+> | --- | --- | --- |
 > |- **MEANDER**|to gather, republish, retranslate|🟧🟧🟧⬛⬛|
 > |- **NOIR FANTASY**|to migrate, purge, publish|🟧🟧⬛⬛⬛|
 > |- **BACK FROM BLACK**|to migrate, transcript, purge, publish|🟧🟧🟧⬛⬛|
+
+### NOTE
+
+> [!note] FOR ENGLISH READERS
+> most of this digital garden will be writter in my native language ([[index]]) as i dont have the time to translate every page, but ill include "en" pages whenever i can

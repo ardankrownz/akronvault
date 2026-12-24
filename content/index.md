@@ -2,8 +2,8 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-24T12:18:34.439Z
-published: 2026-12-24T12:18:34.439Z
+modified: 2026-12-24T14:06:04.960Z
+published: 2026-12-24T14:06:04.960Z
 ---
 
 # AKRON VAULT
@@ -25,9 +25,8 @@ La PURGE est toujours en marche, mais sous cette forme, je me libère les mains 
 ## PROJETS
 
 > [!todo]+ PROJETS EN COURS
-> |PROJET|A FAIRE|WIP|
-> | --- | --- | --- |
 > |- **ACROSS**|à migrer, purger, publier|🟥⬛⬛⬛⬛|
+> | --- | --- | --- |
 > |- **MEANDER**|à rassembler, republier, retraduire|🟧🟧🟧⬛⬛|
 > |- **NOIR FANTASY**|à migrer, purger, publier|🟧🟧⬛⬛⬛|
 > |- **BACK FROM BLACK**|à migrer, transcrire, purger, publier|🟧🟧🟧⬛⬛|
