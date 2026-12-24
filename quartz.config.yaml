@@ -159,9 +159,9 @@ plugins:
     enabled: true
     layout:
       position: left
-      priority: 50
+      priority: 40
     options:
-      folderDefaultState: open
+      folderDefaultState: collapsed
       useSavedState: true
   - source: "@quartz-community/graph"
     enabled: true
