@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-24T12:38:20.711Z
-published: 2026-12-24T12:38:20.711Z
+modified: 2026-12-24T18:18:02.383Z
+published: 2026-12-24T18:18:02.383Z
 ---
 
 # TEST
@@ -14,6 +14,16 @@ this is a test
 \~={red}COLOR TEST=\~
 🟥 <font color="red">RED</font>
 ==🟠ORANGE==
+
+list
+- list
+- list
+after list
+
+callout
+> callout
+> callout
+after callout
 
 %% note %% notes
 %% [[test3]] %% notes

@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-06T13:59:12.132Z
-modified: 2026-12-24T15:57:07.641Z
-published: 2026-12-24T15:57:07.641Z
+modified: 2026-12-24T16:41:00.108Z
+published: 2026-12-24T16:41:00.108Z
 ---
 
 
@@ -10,7 +10,7 @@ published: 2026-12-24T15:57:07.641Z
 
 MEANDER CORE  : histoires principables sous une forme plus ou moins lisible
 
-> [!info] infos et code couleur
+> [!info]+ infos et code couleur
 > | statut | **N** : notes / histoire fragmentaire 🟥⬛⬛ | **R** réécriture / rewrite 🟧🟧⬛ | **S** histoire (story) / rédigé 🟨🟨🟨 |
 > | --- | --- | --- | --- |
 > | taille | **1** : text court / histoire courte | **2** : moyen | **3** : long  |
@@ -29,7 +29,7 @@ MEANDER CORE  : histoires principables sous une forme plus ou moins lisible
 - Story V1 : [[L'Ile_Interdite_04_102]] ; Story V2 / L'Ile de Cristal : [[L'Ile_Interdite_V2_04_102]] - 🟧R2
 
 🟪 05#001 - **L'Arche des Etoiles** : Rencontre Anor Ryka ; première version de l'histoire
-- [[Arche_des_Etoiles_V2]] - 🟧R1
+- [[L'Arche_des_Etoiles_V2]] - 🟧R1
 🟪05#001 - **La Larme de Glace** : Rencontre Axem Ryka, connexion avec l'Oubliette (retale de Arche des Etoiles)
 - [[meander_links#larme de glace]] - 🟧R2
 🟪 06#083 - **La Chaine des Aberrations** : Origine d'Agartha (Azylum), connexion avec l'Oubliette
