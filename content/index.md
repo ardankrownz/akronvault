@@ -2,14 +2,14 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-17T13:14:01.186Z
-modified: 2026-12-24T00:37:37.620Z
-published: 2026-12-24T00:37:37.620Z
+modified: 2026-12-24T14:06:04.960Z
+published: 2026-12-24T14:06:04.960Z
 ---
 
 # AKRON VAULT
 (EN RE-RE-CONSTRUCTION  // IN RE-RE-WORK) >> ENGLISH : [[index_en]]
 
-![[AKRONVAULT/media/random_guy.png]]
+![[quartz/media/random_guy.png]]
 
 Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "**Continuité Arbitraitre**" à travers les méandres de la toile des hommes.
 
@@ -25,9 +25,8 @@ La PURGE est toujours en marche, mais sous cette forme, je me libère les mains 
 ## PROJETS
 
 > [!todo]+ PROJETS EN COURS
-> |PROJET|A FAIRE|WIP|
-> | --- | --- | --- |
 > |- **ACROSS**|à migrer, purger, publier|🟥⬛⬛⬛⬛|
+> | --- | --- | --- |
 > |- **MEANDER**|à rassembler, republier, retraduire|🟧🟧🟧⬛⬛|
 > |- **NOIR FANTASY**|à migrer, purger, publier|🟧🟧⬛⬛⬛|
 > |- **BACK FROM BLACK**|à migrer, transcrire, purger, publier|🟧🟧🟧⬛⬛|

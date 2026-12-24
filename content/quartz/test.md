@@ -1,13 +1,13 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-24T00:37:37.587Z
-published: 2026-12-24T00:37:37.587Z
+modified: 2026-12-24T12:38:20.711Z
+published: 2026-12-24T12:38:20.711Z
 ---
 
 # TEST
 
-## TEST 1
+## TEXT
 
 this is a test
 
@@ -15,16 +15,24 @@ this is a test
 🟥 <font color="red">RED</font>
 ==🟠ORANGE==
 
-## TEST 2 - [[test2]]
+%% note %% notes
+%% [[test3]] %% notes
+note 1
+<!--test--> notes
+note 2
 
+## LINK
+
+[[test2]]
 external link [[obsidian]]
 [[index_en]]
+[[testx.md]] - [[testx]]
 
-### TEST 3 - [[test3]]
+### IMAGE
 
-![[AKRONVAULT/media/random_guy.png]]
+![[quartz/media/random_guy.png]]
 
-![[AKRONVAULT/media/random_guy.png|100]]![[AKRONVAULT/media/random_guy.png|100]]![[AKRONVAULT/media/random_guy.png|100]]
+![[quartz/media/random_guy.png|100]]![[quartz/media/random_guy.png|100]]![[quartz/media/random_guy.png|100]]
 
 ## INDEX
 
