@@ -2,9 +2,10 @@
 publish: true
 aliases:
   - L'Etoile de Feu
+title: L'Etoile de l'Apocalypse
 created: 2026-04-06T14:38:48.270Z
-modified: 2026-12-24T12:46:13.793Z
-published: 2026-12-24T12:46:13.793Z
+modified: 2026-12-24T16:13:23.661Z
+published: 2026-12-24T16:13:23.661Z
 tags:
   - story
 orig: "2000"
@@ -199,6 +200,8 @@ Lave : lave sombre, lave mauve / violette
 %%cf: 06 sonic 06 mephiles / dark iblis monsters%%
 Voix : voix de l'apocalypse
 %%cf: koyanisqatsy%%
+
+![](https://www.youtube.com/watch?v=CMV850rhcQM)
 
 ### Liens
 https://akronvault.com/fr/meander-fr/etoile-de-l-apocalypse
