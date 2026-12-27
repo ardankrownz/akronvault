@@ -4,11 +4,12 @@ aliases:
   - L'Etoile de Feu
 title: L'Etoile de l'Apocalypse
 created: 2026-04-06T14:38:48.270Z
-modified: 2026-12-24T16:13:23.661Z
-published: 2026-12-24T16:13:23.661Z
+modified: 2026-12-27T02:05:18.535Z
+published: 2026-12-27T02:05:18.535Z
 tags:
   - story
 orig: "2000"
+index: "103"
 ---
 
 # L'Etoile de l'Apocalypse
@@ -165,41 +166,34 @@ Gardien de Hereden / Urizel ?
 Cratère de Baratrum / Barathmor ?
 Comète de Medrinor / Baalphom ?
 
-## REF
+## ELEMS %%- REF%%
 
-### Origine :
+### Origine
 rêve / cauchemar : histoire basée sur le souvenir d'un rêve ou d'un ancien cauchemar d'enfance
 récurrence / disparition : ce rêve / cauchemar était récurrent, et revenait sous différentes formes; avant de disparaitre du jour au lendemain
 
 ### souterrain
 monde souterrain / surface inhabitable
-%%cf: 00 alien 3 ruche xeno; 02 time machine 02 souterrains murlocks; 10 gurren laggan%%
+%%cf: 00 alien 3 ruche xeno; 02 time machine 02 souterrains murlocks; 10 gurren laggan ?%%
 créatures noires / creatures rouges : monstres qui rodent dans les souterrains
 %%cf 00 alien xenos; 00 tr1 atlantes; 12 scp with many voices%%
 
 ### surface
-champ de fleurs blanches
-%%cf: 05 sonic x champ de fleur; 13 madoka rebellion champ de fleurs%%
-Fleurs
-%%cf: dandelions ?; 10 avatar woodsprites%%
-Ange de lumière
-%%cf : 12 scp 001 gate guardian%%
+champ de fleurs blanches %%cf: 05 sonic x champ de fleur; 13 madoka rebellion champ de fleurs%%
+Fleurs %%cf: dandelions ?; 10 avatar woodsprites%%
+Ange de lumière %%cf : 12 scp 001 gate guardian%%
 
 ### apocalypse
 comète / météore
-%%00 fifth element evil
-05 jak 3 dark maker ship / étoile du jour
-05 shadow the hedgehog black comet
-15 adventure time comète
-00 tintin fin du monde météore ?%%
+%%00 fifth element evil ; 00 tintin fin du monde météore ?
+05 jak 3 dark maker ship / étoile du jour ; 05 shadow the hedgehog black comet
+15 adventure time comète%%
 Impact / Explosion
 %%92 terminator 2 jour du jugement / bombe à hydrogène
 01 spirit within guerre des fantomes / explosion planète
 96 evangelion troisième impact%%
-Lave : lave sombre, lave mauve / violette
-%%cf: 06 sonic 06 mephiles / dark iblis monsters%%
-Voix : voix de l'apocalypse
-%%cf: koyanisqatsy%%
+Lave : lave sombre, lave mauve / violette %%cf: 06 sonic 06 mephiles / dark iblis monsters%%
+Voix : voix de l'apocalypse %%cf: koyanisqatsy%%
 
 ![](https://www.youtube.com/watch?v=CMV850rhcQM)
 

@@ -1,20 +1,31 @@
+properties:
+  note.apro:
+    displayName: aprox
 views:
   - type: table
     name: Table
     filters:
       and:
-        - file.inFolder("A_X/Meander")
+        - file.inFolder("Meander")
         - file.ext != "ini"
     order:
       - file.folder
       - file.name
-      - name
+      - title
       - x
-      - apro
+      - publish
+      - index
       - orig
+      - tags
+      - aprox
       - edit
       - last
       - file.mtime
     sort:
       - property: file.folder
         direction: ASC
+    columnSize:
+      note.title: 159
+      note.index: 61
+      note.edit: 97
+      note.last: 96
