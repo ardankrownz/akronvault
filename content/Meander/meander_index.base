@@ -12,8 +12,6 @@ views:
       - file.folder
       - file.name
       - title
-      - x
-      - publish
       - index
       - orig
       - tags
@@ -21,6 +19,8 @@ views:
       - edit
       - last
       - file.mtime
+      - x
+      - publish
     sort:
       - property: file.folder
         direction: ASC
@@ -29,3 +29,5 @@ views:
       note.index: 61
       note.edit: 97
       note.last: 96
+      file.mtime: 116
+      note.publish: 27
