@@ -2,8 +2,8 @@
 publish: true
 title: L'Ile Interdite
 created: 2026-04-06T16:06:52.046Z
-modified: 2026-12-27T02:57:24.702Z
-published: 2026-12-27T02:57:24.702Z
+modified: 2026-12-27T15:57:41.731Z
+published: 2026-12-27T15:57:41.731Z
 tags:
   - story
 orig: "2004"
@@ -72,10 +72,10 @@ Vide : mais elle a disparu, comme si son ancien pote avait absorbé toute sa sub
 ### Monstre
 
 Roselière
-Plage : puis commence à entendre des bruits près de la plage
+Plage : puis il commence à entendre des bruits près de la plage
 Rivière : le garcon suit une rivière qui débouche sur une roselière en bord de mer
 Roseaux : le garcon se cache derrière des roseaux près de l'eau
-Autres : le garcon voit deux de ces potes au milieux des roseaux
+Autres : le garcon voit deux de ses potes au milieux des roseaux
 Pèche : les deux jeunes pèchent du poisson au milieu de la roselière / du band de roseaux
 
 Monstre
@@ -83,7 +83,7 @@ Monstre : il y a une sorte de crocodile ou dragon amphibie caché dans les rosea
 Eau : un monstre qui rodait dans les mêmes eaux
 Embuscade : derrière eux un monstre qu'ils n'ont pas vu est caché dans les roseaux
 Fronde : le garcon choppe son lance pierre et leur tire dans la tête, le garcon essaie de les prévenir
-Bruit : pour éviter de faire du bruit et se faire attaquer, et les faire réagir pour qu'ils voient la bête
+Bruit : pour les faire réagir et qu'ils voient la bête, et éviter de faire du bruit pour se faire attaquer lui aussi
 
 Massacre
 Mort : l'un deux tombe à l'eau et se fait dévorer par le monstre aquatique dans les roseaux
