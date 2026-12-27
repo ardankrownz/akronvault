@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-04-06T13:59:12.132Z
-modified: 2026-12-27T02:58:03.651Z
-published: 2026-12-27T02:58:03.651Z
+modified: 2026-12-27T03:35:57.319Z
+published: 2026-12-27T03:35:57.319Z
 ---
 
 # MEANDER CORE - [[Meander]]
@@ -129,7 +129,7 @@ histo : [[Le_Colosse_de_Ferraille_20170809]] - 🟨S2
 ### 18-01
 
 🟪 180120 - **La Terre des Géants** : Foret souterraine d'Agartha, ou ruines de l'ile des monstres
-notes : [[La_Terre_des_Géants_20180120]] - [[meander_links#terre des géants]] - 🟥N1
+notes : [[La_Terre_des_Géants_20180120]] - 🟥N1 %%- liens : [[meander_links#terre des géants]]%%
 
 ### 18-05 - 180508 - Le Panda - Quintalogie du Panda
 note : histoires déconnectées liées par la présence d'un certain "Panda"
@@ -150,9 +150,9 @@ histo : [[Rave_de_Démons_20180811]] - note : apparition du / de la "Panda" - �
 histo : [[Squat_de_manoir_abandonné_20180819]] - 🟨S1
 
 🟪 181011 - **Traqué par un monstre** : Nero tente de retrouver Skuld dans des ruines urbaines
-histo / notes : [[Traque_de_monstre_20181011]] - [[meander_links#traque de monstre]] - 🟨S1
+histo / notes : [[Traque_de_monstre_20181011]] - 🟨S1 %%- [[meander_links#traque de monstre]] %%
 
-🟪 181028 - Légion de Glace : Nero et Tsu affrontent un monstre de glace dans un lac souterrain
+🟪 181028 - **Légion de Glace** : Nero et Tsu affrontent un monstre de glace dans un lac souterrain
 histo / notes : [[Légion_de_Glace_20181028]] - 🟨S1
 
 🟪 181029 - Squeaky Cheeks : Nero et Didi chassent du démon
@@ -160,10 +160,10 @@ histo / notes : ???? - 🟥N1
 
 🟪 181104 - L'Entrainement du chasseur : Nero et Tsu chassent du monstre / traquent des reliques
 plot : traque de reliques soumarines
-histo : [[L'Entrainement_du_Chasseur_20181104]] - [[L'Entrainement_du_Chasseur_20181104.docx]] (read only)
+histo : [[L'Entrainement_du_Chasseur_20181104]] - 🟨S2 %%- [[L'Entrainement_du_Chasseur_20181104.docx]] (read only)%%
 
 🟪 181205 - Soins de la dragonne : Nero se fait soigner par Tsunami
-histo / notes : [[Soins_du_dragon_20181205]] - [[meander_links#soins du dragon]] - 🟨S1
+histo / notes : [[Soins_du_dragon_20181205]] - 🟨S1 %%- [[meander_links#soins du dragon]]%%
 
 🟪 181214 - **La Prison des Chevaux** : Continuité improbable entre deux histoires cheloues
 - La Prison souterraine : Argan explore un tombeau ancien
@@ -179,12 +179,12 @@ histo / notes : [[Ruines_de_métal_20181226]] - 🟧R1
 ### 19-05 - 20190502 - Bordel
 
 🟪 190502 - **Le Bordel / Trilogie du Bordel** : Bordel comme y avait pas eu depuis longtemps
-note : Omnibordel de Cul ! - Stories : /AX ; relink in process - 🟧R3
+note : Omnibordel de Cul ! - Stories : /AX (relink in process) - 🟧R3
 
 ### 19 09
 
 🟪 190929 - **La Vallée de Corail** : Nero explore une région surréaliste infestée de monstres
-histo : [[La_Vallée_de_Corail_20190929]] - [[La_Vallée_de_Corail_20190929.docx]] (read only) - 🟨S1
+histo : [[La_Vallée_de_Corail_20190929]] - 🟨S1 %%- [[La_Vallée_de_Corail_20190929.docx]] (read only)%%
 
 ## 20
 
@@ -196,14 +196,13 @@ histo : [[La_Vallée_de_Corail_20190929]] - [[La_Vallée_de_Corail_20190929.docx
 histo : [[Dreamcatcher_Hag_20200328]] - 🟧R1
  
  🟪 2020-04-09 - Love Interest / Love Intersect : Histoire random de lycéens, de robots, et de monstres
-histo : [[Love_Interest_20200409]] - [[Love_Interest_20200409.docx]] - [[Love_Interest_en_20200409]] - 🟨S2
-liens : [[meander_links#love interest]]
+histo : [[Love_Interest_20200409]] - EN [[Love_Interest_en_20200409]] - 🟨S2
+%%liens : [[Love_Interest_20200409.docx]] - [[meander_links#love interest]]%%
 
 ### 21
 
-🟪 2021-09-22 - **Ghulmera / Gularexia** : "Kaiju" sans nom, une saloperie trash
-note : à la croisée entre SCP 682 et The Thing
-histo : [[Ghulmera_20210922]] - [[meander_links#ghulmera]] - 🟨S2
+🟪 2021-09-22 - **Ghulmera / Gularexia** : "Kaiju" sans nom, une saloperie trash ; à la croisée entre SCP 682 et The Thing
+histo : [[Ghulmera_20210922]] - 🟨S2 %%- [[meander_links#ghulmera]]%%
 
 ### 22
 

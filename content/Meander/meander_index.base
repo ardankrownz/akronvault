@@ -25,7 +25,7 @@ views:
       - property: file.folder
         direction: ASC
     columnSize:
-      note.title: 159
+      note.title: 167
       note.index: 61
       note.edit: 97
       note.last: 96
