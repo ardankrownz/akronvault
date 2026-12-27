@@ -7,5 +7,14 @@ views:
     order:
       - file.folder
       - file.name
+      - title
+      - tags
+      - orig
+      - file.mtime
+    sort:
+      - property: tags
+        direction: ASC
+      - property: file.folder
+        direction: ASC
     columnSize:
       file.folder: 236

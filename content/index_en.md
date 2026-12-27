@@ -1,9 +1,9 @@
 ---
 publish: true
-title: AKRON VAULT
+title: AKRON VAULT (EN)
 created: 2026-12-20T04:41:09.118Z
-modified: 2026-12-24T14:05:47.835Z
-published: 2026-12-24T14:05:47.835Z
+modified: 2026-12-27T15:12:00.728Z
+published: 2026-12-27T15:12:00.728Z
 ---
 
 # AKRON VAULT

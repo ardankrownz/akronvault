@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Les Contes des Méandres
 created: 2026-04-06T13:56:51.006Z
-modified: 2026-12-24T13:13:20.929Z
-published: 2026-12-24T13:13:20.929Z
+modified: 2026-12-27T14:19:14.578Z
+published: 2026-12-27T14:19:14.578Z
 ---
 
 
@@ -41,15 +41,12 @@ Origine des concepts actuels
 ### Dev
 Dev : 2005-2010, 2015-2020
 
-### Liens
-[[meander_links#MEANDER]]
-
 ## MEANDERS
 [[meander_index.base]]
 
 ### MEANDER CORE
-[[meander_core]] - 
 Noyau / Histoires : histoires principales / interessantes
+[[meander_core]]
 
 ### MEANDER LOG / MEANDER STREAM
 Meander Log / Journal : journal des méandres
@@ -62,3 +59,6 @@ Meander Log / Journal : journal des méandres
 Carte : carte des méandres
 
 ![[meander_map.canvas]]
+
+### %%Liens%%
+%%[[meander_links#MEANDER]]%%
