@@ -83,14 +83,41 @@ plugins:
   - source: "@quartz-community/github-flavored-markdown"
     enabled: true
     order: 30
+  # - source: "@quartz-community/table-of-contents"
+    # enabled: true
+    # order: 40
+    # layout:
+      # position: left
+      # priority: 50
+    # options:
+      # maxDepth: 4
+  # 1. Right sidebar on desktop & tablet (> 800px)
   - source: "@quartz-community/table-of-contents"
     enabled: true
-    order: 50
-    layout:
-      position: left
-      priority: 60
     options:
       maxDepth: 4
+      minEntries: 1
+      showByDefault: true
+      collapseByDefault: false
+      layout: modern
+      order: 50
+    layout:
+      position: right
+      priority: 30
+      display: desktop-only
+  # 2. Left sidebar on mobile / small screens (<= 800px)
+  - source: "@quartz-community/table-of-contents"
+    enabled: true
+    options:
+      maxDepth: 4
+      minEntries: 1
+      showByDefault: true
+      collapseByDefault: false # Recommended so it doesn't crowd the mobile header
+      layout: modern # Often works better than 'modern' in compact mobile headers
+    layout:
+      position: left
+      priority: 40
+      display: mobile-only
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -191,7 +218,7 @@ plugins:
     enabled: true
     layout:
       position: right
-      priority: 50
+      priority: 60
   - source: "@quartz-community/article-title"
     enabled: true
     layout:
@@ -284,6 +311,9 @@ plugins:
       priority: 15
       display: all
 layout:
+  sidebars:
+     left: scroll
+     right: fit
   groups:
     toolbar:
       priority: 35
@@ -299,8 +329,11 @@ layout:
     folder:
       exclude:
         - reader-mode
+        - graph-view
+        - back-links
+        - table-of-content
       positions:
-        right: []
+        #right: []
     tag:
       exclude:
         - reader-mode

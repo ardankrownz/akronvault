@@ -5,7 +5,7 @@
 // PAGE WIDTH
 .page {
   width: flex;
-  max-width: 90vw; // 1800px ou 90vw pour une largeur fluide
+  max-width: 99vw; // 1800px ou 90vw pour une largeur fluide
 }
 .page-header {
  margin-top: 2rem;
@@ -22,7 +22,13 @@
 // SIDEBARS
 .left {
  padding: 2rem 2rem 2rem;
- resize: both; // LEFT RESIZE horizontal
+ resize: horizontal; // LEFT RESIZE both
+ overflow: scroll;
+ max-width: fill-available;
+}
+.right {
+ padding: 2rem 2rem 2rem;
+ resize: horizontal; // LEFT RESIZE both
  overflow: scroll;
  max-width: fill-available;
 }
@@ -86,6 +92,67 @@
 .explorer-content ul li > a.active { // FILE
  color: var(--tertiary)
 }
+// Prevent Quartz Explorer from truncating long file and folder names
+.explorer {
+  .explorer-content {
+    overflow-x: auto;
+	// Ensure nested lists expand to fit their longest child
+    ul {
+      width: max-content;
+      min-width: 100%;
+    }
+	// Disable ellipsis truncation
+    ul li > a,
+    .folder-container div > a,
+    .folder-container div > button {
+      white-space: nowrap;
+      overflow: visible;
+      text-overflow: clip;
+    }
+	
+    ul.explorer-ul {
+      li a,
+      li .folder-container div > a,
+      li .folder-container div > button {
+        white-space: normal;
+        text-overflow: unset;
+        overflow: visible;
+        line-height: 1.3;
+        padding-top: 0.15rem;
+        padding-bottom: 0.15rem;
+      }
+
+      // Keeps the folder collapse chevron aligned with the first line of wrapped text
+      li .folder-container {
+        align-items: flex-start;
+
+        svg {
+          margin-top: 0.3rem;
+          flex-shrink: 0;
+        }
+      }
+    }
+  }
+}
+// MOBILE
+@media all and ($mobile) {
+  .explorer {
+    // Targets the expanded mobile drawer
+    .explorer-content {
+      width: 75vw; // Adjust to your preferred width (e.g., 280px or 80%)
+      max-width: 320px;
+      border-right: 1px solid var(--lightgray);
+      box-shadow: 4px 0 15px rgba(0, 0, 0, 0.15);
+    }
+  }
+    .page-title {
+      white-space: nowrap;
+      overflow: horizontal;
+      text-overflow: ellipsis;
+      font-size: 1.25rem; // Slightly smaller title so more fits before truncating
+      max-width: 55vw;    // Leaves room for Search, Darkmode, and Explorer icons
+    }
+}
 
 // .explorer-ul { // HIGHLIGHT FOLDER ROW DOESNT WORK
   // // Highlight the folder row when its link has the .active class
@@ -126,9 +193,11 @@
 .toc-content li:has(> a.in-view):not(:has(~ li a.in-view)) > a {
   background-color: var(--highlight);
 }
+
 // ____________________________________________________________
 // CENTER
 .center {
+  padding: 0 2rem 0;
   row-gap: 0.25rem; // adjust to taste
 }
 .center .markdown-preview-view > :first-child {
