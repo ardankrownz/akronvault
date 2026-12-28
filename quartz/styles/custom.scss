@@ -147,7 +147,7 @@
   }
     .page-title {
       white-space: nowrap;
-      overflow: horizontal;
+      overflow: scroll;
       text-overflow: ellipsis;
       font-size: 1.25rem; // Slightly smaller title so more fits before truncating
       max-width: 55vw;    // Leaves room for Search, Darkmode, and Explorer icons
@@ -197,7 +197,7 @@
 // ____________________________________________________________
 // CENTER
 .center {
-  padding: 0 2rem 0;
+  margin: 0 1rem 0;
   row-gap: 0.25rem; // adjust to taste
 }
 .center .markdown-preview-view > :first-child {
