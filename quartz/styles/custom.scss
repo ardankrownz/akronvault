@@ -20,23 +20,22 @@
 }
 // ____________________________________________________________
 // SIDEBARS
+
 .left {
  padding: 2rem 2rem 2rem;
  resize: both; // LEFT RESIZE horizontal
- overflow: scroll;
- max-width: fill-available;
-}
-.right {
- padding: 2rem 2rem 2rem;
- resize: horizontal; // LEFT RESIZE both
- overflow: scroll;
+ overflow: auto;
  max-width: fill-available;
 }
 .page-title {
  margin: 0;
 }
+
 .right {
-	padding: 2rem 2rem 2rem;
+ padding: 2rem 2rem 2rem;
+ resize: horizontal; // LEFT RESIZE both
+ overflow: auto;
+ max-width: fill-available;
 }
 
 // SEACH BOXES SWITCH
@@ -147,11 +146,23 @@
   }
     .page-title {
       white-space: nowrap;
-      overflow: scroll;
+      overflow: auto;
       text-overflow: ellipsis;
       font-size: 1.25rem; // Slightly smaller title so more fits before truncating
       max-width: 55vw;    // Leaves room for Search, Darkmode, and Explorer icons
     }
+	[data-quartz-component="TableOfContents"],
+  .toc {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; // Smooth scrolling on iOS
+
+    // Optional: prevents long heading links from wrapping so they actually scroll horizontally
+    ul,
+    li,
+    a {
+      white-space: nowrap;
+    }
+  }
 }
 
 // .explorer-ul { // HIGHLIGHT FOLDER ROW DOESNT WORK
