@@ -22,7 +22,7 @@
 // SIDEBARS
 .left {
  padding: 2rem 2rem 2rem;
- resize: horizontal; // LEFT RESIZE both
+ resize: both; // LEFT RESIZE horizontal
  overflow: scroll;
  max-width: fill-available;
 }
