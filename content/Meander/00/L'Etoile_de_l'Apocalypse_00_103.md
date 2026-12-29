@@ -4,8 +4,8 @@ aliases:
   - L'Etoile de Feu
 title: L'Etoile de l'Apocalypse
 created: 2026-04-06T14:38:48.270Z
-modified: 2026-12-27T02:05:18.535Z
-published: 2026-12-27T02:05:18.535Z
+modified: 2026-12-28T17:08:13.159Z
+published: 2026-12-28T17:08:13.159Z
 tags:
   - story
 orig: "2000"
@@ -16,7 +16,7 @@ index: "103"
 
 ## HISTOIRE - MEMOIRE
 
-Vision de la fin du monde
+Le plus lointain souvenir, une vision de la fin du monde.
 
 ### Souvenir V0
 
@@ -54,7 +54,7 @@ cratère : laissant un immense cratère de lave noire / magma noir informe
 voix : on entend des voix qui sortent du cratère, des voix déformées, comme des paroles et incantations démoniaques
 oubli : perd connaissance
 
-### Souvenirs V2
+### Souvenir V2
 
 Je me réveille dans un endroit sombre et étroit, l'air est chaud étouffant
 cela ressemble à un tunnel / ou une maison dans l'obscurité, il y a du bordel dans tous les sens, c'est difficile de se déplacer

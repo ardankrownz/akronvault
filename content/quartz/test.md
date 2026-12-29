@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-24T18:18:02.383Z
-published: 2026-12-24T18:18:02.383Z
+modified: 2026-12-29T00:35:17.248Z
+published: 2026-12-29T00:35:17.248Z
 ---
 
 # TEST
@@ -43,6 +43,42 @@ external link [[obsidian]]
 ![[quartz/media/random_guy.png]]
 
 ![[quartz/media/random_guy.png|100]]![[quartz/media/random_guy.png|100]]![[quartz/media/random_guy.png|100]]
+
+## HTML
+
+### ALIGN
+<div align="center"><img src="Medium/logo/akron.png" width="300"></div>
+
+### TABLE
+
+<table><tr>
+<td><img src="Medium/logo/akron.png" width="300"></td>
+<td><p>AKRON VAULT est une archive qui rassemble les travaux fragmentés et inachevés développés ou conceptualisés par ARDAN KROWNZ.<br>
+Les principaux travaux gravitent autour de ACROSS, un univers persistant en constante évolution développé sur plusieurs media.<br>
+L'objectif de ce site web est de rassembler ces travaux sous une forme consultable et partageable.</p></td>
+</tr></table>
+
+<table><tr>
+<td><img src="quartz/media/random_guy.png"></td>
+<td><p>Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "<b>Continuité Arbitraitre</b>" à travers les méandres de la toile des hommes.<br>
+La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient à me casser les couilles.</p></td>
+</tr></table>
+
+### COLUMNS
+<div class="row"><div class="col-img">
+<img src="Medium/logo/akron.png" width="300"></div>
+<div class="col-txt">
+<p>AKRON VAULT est une archive qui rassemble les travaux fragmentés et inachevés développés ou conceptualisés par ARDAN KROWNZ.<br><br>
+Les principaux travaux gravitent autour de ACROSS, un univers persistant en constante évolution développé sur plusieurs media.<br><br>
+L'objectif de ce site web est de rassembler ces travaux sous une forme consultable et partageable.</p>
+</div></div>
+<br>
+<div class="row"><div class="col-img">
+<img class="floatr" src="quartz/media/random_guy.png"></div>
+<div class="col-txt">
+<p>Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "<b>Continuité Arbitraitre</b>" à travers les méandres de la toile des hommes.<br><br>
+La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient à me casser les couilles.</p>
+</div></div>
 
 ## INDEX
 
