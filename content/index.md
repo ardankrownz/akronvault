@@ -2,25 +2,26 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-29T00:07:05.677Z
-modified: 2026-12-29T00:37:28.103Z
-published: 2026-12-29T00:37:28.103Z
+modified: 2026-12-29T01:22:20.422Z
+published: 2026-12-29T01:22:20.422Z
 ---
 
 # AKRON VAULT
 (EN RE-RE-CONSTRUCTION  // IN RE-RE-WORK) >> ENGLISH : [[index_en]]
 
-<div class="floatb">
-<img src="Medium/logo/akron.png" width="300" class="floatl">
-<p>AKRON VAULT est une archive qui rassemble les travaux fragmentés et inachevés développés ou conceptualisés par ARDAN KROWNZ.<br><br>
-Les principaux travaux gravitent autour de ACROSS, un univers persistant en constante évolution développé sur plusieurs media.<br><br>
-L'objectif de ce site web est de rassembler ces travaux sous une forme consultable et partageable.</p>
-</div>
-<br>
-<div class="floatb">
-<img src="quartz/media/random_guy.png" class="floatr">
-<p>Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "<b>Continuité Arbitraitre</b>" à travers les méandres de la toile des hommes.<br><br>
-La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient vraiment à me casser les couilles.(<a>https://akronvault.com</a>)</p>
-</div>
+<div align="center"><img src="Medium/logo/akron.png" width="300"></div>
+
+AKRON VAULT est une archive qui rassemble les travaux fragmentés et inachevés développés ou conceptualisés par ARDAN KROWNZ.
+
+Les principaux travaux gravitent autour de ACROSS, un univers persistant en constante évolution développé sur plusieurs media.
+
+L'objectif de ce site web est de rassembler ces travaux sous une forme consultable et partageable.
+
+<div align="center"><img src="Medium/token/random_guy.png"></div>
+
+Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "<b>Continuité Arbitraitre</b>" à travers les méandres de la toile des hommes.
+
+La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient vraiment à me casser les couilles. (https://akronvault.com)
 
 ## NOTE
 
