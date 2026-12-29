@@ -1,13 +1,13 @@
 ---
 publish: true
 created: 2026-04-06T13:59:12.132Z
-modified: 2026-12-27T03:35:57.319Z
-published: 2026-12-27T03:35:57.319Z
+modified: 2026-12-28T01:01:43.498Z
+published: 2026-12-28T01:01:43.498Z
 ---
 
 # MEANDER CORE - [[Meander]]
 
-MEANDER CORE : histoires principables sous une forme plus ou moins lisible
+MEANDER CORE : histoires principales sous une forme plus ou moins lisible
 
 > [!info]+ infos et code couleur
 > | statut | **N** : notes / histoire fragmentaire 🟥⬛⬛ | **R** réécriture / rewrite 🟧🟧⬛ | **S** histoire (story) / rédigé 🟨🟨🟨 |
@@ -29,7 +29,7 @@ Notes : [[L'Ile_du_Voyageur_02_035]] - 🟧R1
 Histo / Notes : [[La_Tempête_de_cendre_03_054]] - 🟧R1
 
 🟪 04#102 - **L'Ile Interdite / L'Ile de Cristal**
-Histo V1 : [[L'Ile_Interdite_04_102]] ; Story V2 / L'Ile de Cristal : [[L'Ile_Interdite_V2_04_102]] - 🟧R2
+Histo V1 : [[L'Ile_Interdite_04_102]] - Story V2 / L'Ile de Cristal : [[L'Ile_Interdite_V2_04_102]] - 🟧R2
 
 🟪 05#001 - **L'Arche des Etoiles** : Rencontre Anor Ryka ; première version de l'histoire
 histo : [[L'Arche_des_Etoiles_V2]] - 🟧R1

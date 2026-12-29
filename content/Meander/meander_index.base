@@ -24,6 +24,10 @@ views:
     sort:
       - property: file.folder
         direction: ASC
+      - property: file.name
+        direction: ASC
+      - property: orig
+        direction: ASC
     columnSize:
       note.title: 167
       note.index: 61

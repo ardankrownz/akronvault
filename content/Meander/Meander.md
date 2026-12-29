@@ -3,8 +3,8 @@ publish: true
 aliases:
   - Les Contes des Méandres
 created: 2026-04-06T13:56:51.006Z
-modified: 2026-12-27T14:19:14.578Z
-published: 2026-12-27T14:19:14.578Z
+modified: 2026-12-28T00:59:11.373Z
+published: 2026-12-28T00:59:11.373Z
 ---
 
 
@@ -17,11 +17,9 @@ mais dont certaines histoires font écho à l'univers "principal" : ACROSS
 ## Infos
 
 ### Titres
-- MEANDER / Meander
-- MAEANDER / Maeander
-- ACROSS Meander
+- MEANDER / Meander / MAEANDER / Maeander
+- ACROSS Meander / ACROSS Maeander
 - Nihil Compendium
-- ACROSS Maeander
 - Les Contes des Méandres
 - ARC 0
 - Journal des Oublis
