@@ -28,15 +28,16 @@
  overflow: auto;
  max-width: fill-available;
 }
-.page-title {
- margin: 0;
-}
-
 .right {
  padding: 2rem 2rem 2rem;
- resize: horizontal; // LEFT RESIZE both
+ resize: both; // LEFT RESIZE both
  overflow: auto;
  max-width: fill-available;
+}
+
+//TITLE
+.page-title {
+ margin: 0;
 }
 
 // SEACH BOXES SWITCH
@@ -205,7 +206,7 @@
 // ____________________________________________________________
 // CENTER
 .center {
-  margin: 0 1rem 0;
+  padding: 0 1rem 0;
   row-gap: 0.25rem; // adjust to taste
 }
 .center .markdown-preview-view > :first-child {
