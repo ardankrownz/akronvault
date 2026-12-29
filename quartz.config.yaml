@@ -312,7 +312,7 @@ plugins:
       display: all
 layout:
   sidebars:
-     left: scroll
+     left: fit
      right: fit
   groups:
     toolbar:
