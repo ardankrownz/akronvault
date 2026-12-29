@@ -6,6 +6,7 @@
 .page {
   width: flex;
   max-width: 99vw; // 1800px ou 90vw pour une largeur fluide
+  overflow: auto;
 }
 .page-header {
  margin-top: 2rem;
@@ -279,21 +280,4 @@ margin: 2rem 0 1em;
 }
 h4 { border-bottom: 2px dotted var(--lightgray); }
 margin: 2rem 0 1em;
-}
-
-.floatl {
-  float: left; /* Place l'image à gauche (utilisez "right" pour la droite) */
-  margin-right: 1rem; /* Espace le texte : haut, droite, bas, gauche */
-  /* max-width: 300px; Limite la largeur de l'image */
-}
-.floatr {
-  float: right; /* Place l'image à gauche (utilisez "right" pour la droite) */
-  margin-left: 1rem; /* Espace le texte : haut, droite, bas, gauche */
-  /* max-width: 300px; Limite la largeur de l'image */
-}
-/* Empêche le conteneur de s'effondrer si le texte est plus court que l'image */
-.floatb::after {
-  content: "";
-  display: table;
-  clear: both;
 }
