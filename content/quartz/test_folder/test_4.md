@@ -2,8 +2,8 @@
 publish: true
 title: TEST 44
 created: 2026-12-17T13:10:56.371Z
-modified: 2026-12-24T15:23:09.039Z
-published: 2026-12-24T15:23:09.039Z
+modified: 2026-12-29T01:19:37.399Z
+published: 2026-12-29T01:19:37.399Z
 tags:
   - "#a"
 author: MOI
@@ -11,7 +11,7 @@ author: MOI
 
 this is test 4
 
-![[quartz/media/random_guy.png]]
+![[Medium/token/random_guy.png]]
 
 ## PARA 1
 

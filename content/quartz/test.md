@@ -1,8 +1,8 @@
 ---
 publish: true
 created: 2026-12-16T18:09:50.404Z
-modified: 2026-12-29T00:35:17.248Z
-published: 2026-12-29T00:35:17.248Z
+modified: 2026-12-29T01:19:37.380Z
+published: 2026-12-29T01:19:37.380Z
 ---
 
 # TEST
@@ -40,9 +40,9 @@ external link [[obsidian]]
 
 ### IMAGE
 
-![[quartz/media/random_guy.png]]
+![[Medium/token/random_guy.png]]
 
-![[quartz/media/random_guy.png|100]]![[quartz/media/random_guy.png|100]]![[quartz/media/random_guy.png|100]]
+![[Medium/token/random_guy.png|100]]![[Medium/token/random_guy.png|100]]![[Medium/token/random_guy.png|100]]
 
 ## HTML
 
@@ -79,6 +79,22 @@ L'objectif de ce site web est de rassembler ces travaux sous une forme consultab
 <p>Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "<b>Continuité Arbitraitre</b>" à travers les méandres de la toile des hommes.<br><br>
 La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient à me casser les couilles.</p>
 </div></div>
+
+### FLOAT
+
+<div class="floatb">
+<img src="Medium/logo/akron.png" width="300" class="floatl">
+<p>AKRON VAULT est une archive qui rassemble les travaux fragmentés et inachevés développés ou conceptualisés par ARDAN KROWNZ.<br><br>
+Les principaux travaux gravitent autour de ACROSS, un univers persistant en constante évolution développé sur plusieurs media.<br><br>
+L'objectif de ce site web est de rassembler ces travaux sous une forme consultable et partageable.</p>
+</div>
+<br>
+<div class="floatb">
+<img src="quartz/media/random_guy.png" class="floatr">
+<p>Bienvenue à vous mes frères. Ceci est une énième tentative de déployer la "<b>Continuité Arbitraitre</b>" à travers les méandres de la toile des hommes.<br><br>
+La PURGE est toujours en marche, mais sous cette forme, je me libère les mains de moultes copiers-collers à la con qui commencaient vraiment à me casser les couilles.(<a>https://akronvault.com</a>)</p>
+</div>
+
 
 ## INDEX
 
