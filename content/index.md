@@ -2,8 +2,8 @@
 publish: true
 title: AKRON VAULT
 created: 2026-12-29T00:07:05.677Z
-modified: 2026-12-29T01:22:20.422Z
-published: 2026-12-29T01:22:20.422Z
+modified: 2027-01-01T18:15:23.732Z
+published: 2027-01-01T18:15:23.732Z
 ---
 
 # AKRON VAULT
@@ -31,10 +31,9 @@ La PURGE est toujours en marche, mais sous cette forme, je me libère les mains 
 > - des notes en vrac TRES expérimentales
 > - de la violence et des scénarios parfois suggestifs
 > - de l'humour noir parfois TRES douteux
+> - des textes en francais et en englais quelques fois
 
-Ce site est pour l'instant en construction permanente, car il est en train de devenir une sorte de jardin numérique, c'est à dire un espace dynamique synchronisé avec mes écrits tordus.
-
-Espace que j'ai cherché pendant tant d'années...
+Ce site est pour l'instant en construction permanente, car il est en train de devenir une sorte de jardin numérique, c'est à dire un espace dynamique synchronisé avec mes écrits tordus. Espace que j'ai cherché pendant tant d'années...
 
 Attendez vous à des mises à jours fréquentes et improbables.
 
@@ -49,7 +48,7 @@ Attendez vous à des mises à jours fréquentes et improbables.
 ## CITATIONS
 
 > [!cite] CITATION DU JOUR
-> - "A quoi ca sert Noël ?" - "A SE VENGER !!" - Le Grinch (2000)
+> "Dream no small dreams, for they have no power to move the hearts of men" - Johann Wolfgang von Goethe
 
 ## INDEX
 

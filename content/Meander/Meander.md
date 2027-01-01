@@ -3,10 +3,9 @@ publish: true
 aliases:
   - Les Contes des Méandres
 created: 2026-04-06T13:56:51.006Z
-modified: 2026-12-28T00:59:11.373Z
-published: 2026-12-28T00:59:11.373Z
+modified: 2027-01-01T23:48:12.444Z
+published: 2027-01-01T23:48:12.444Z
 ---
-
 
 # MEANDER
 
@@ -42,16 +41,19 @@ Dev : 2005-2010, 2015-2020
 ## MEANDERS
 [[meander_index.base]]
 
-### MEANDER CORE
-Noyau / Histoires : histoires principales / interessantes
-[[meander_core]]
+### MEANDER TALES
+Histoires : histoires principales / interessantes
+[[meander_tales]]
 
-### MEANDER LOG / MEANDER STREAM
+### MEANDER STREAM
 Meander Log / Journal : journal des méandres
 [[23_Meander]]
 [[24_Meander]]
 [[25_Meander]]
 [[26_meander]]
+
+### MEANDER TALES
+MEANDER MEMORIES : souvenirs d'histoires fragmentaires (index 000-200)
 
 ### MEANDER MAP
 Carte : carte des méandres

@@ -1,7 +1,7 @@
 {
 	"nodes":[
 		{"id":"7b47e029ca5c57e7","type":"file","file":"Meander/Meander.md","x":-160,"y":-940,"width":400,"height":400},
-		{"id":"d0024f33f39dcfe7","type":"file","file":"Meander/meander_core.md","x":-660,"y":-300,"width":400,"height":400},
+		{"id":"d0024f33f39dcfe7","type":"file","file":"Meander/meander_tales.md","x":-660,"y":-300,"width":400,"height":400},
 		{"id":"411d8b5331aa6261","x":-160,"y":-300,"width":400,"height":400,"type":"file","file":"Meander/meander_index.base"}
 	],
 	"edges":[
